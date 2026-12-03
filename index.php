@@ -2,7 +2,7 @@
 require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/database.php';
 
-$pageTitle = "Officina Meccanica & Diagnosi Elettronica Villa Landri";
+$pageTitle = "HK Garage di Harshit e Karan - Officina Meccanica";
 
 // Fetch latest news from Database (most recent first)
 $latestNews = [];
@@ -72,7 +72,7 @@ if (empty($servicesList)) {
         [
             'id' => 5,
             'name' => 'Gommista',
-            'description' => 'Vendita, montaggio, equilibratura, convergenza 3D e cambio gomme stagionale.'
+            'description' => 'Vendita, montaggio, equilibratura, convergenza e cambio gomme stagionale.'
         ],
         [
             'id' => 6,
@@ -295,7 +295,7 @@ require_once __DIR__ . '/includes/header.php';
           <div class="inline-flex items-center gap-2.5 mb-6">
             <span class="w-2 h-2 rounded-full bg-brand animate-pulse"></span>
             <span class="text-[11px] font-extrabold text-ink tracking-[0.18em] uppercase font-display">
-              Officina Multimarca · Villa Landri (BG)
+              HK Garage - Officina meccanica a Villa Landri (BG)
             </span>
           </div>
 
@@ -305,7 +305,7 @@ require_once __DIR__ . '/includes/header.php';
           </h1>
 
           <p class="mt-5 text-base sm:text-lg text-ink/80 max-w-xl leading-relaxed font-medium">
-            Scopri la nostra sede operativa: meccanica di precisione, diagnosi elettronica 4.0,
+            Scopri la nostra sede operativa: riparazioni meccaniche, diagnosi elettronica 4.0,
             centro revisioni e gommista sotto un unico tetto.
           </p>
 
@@ -338,7 +338,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="h-7 w-px bg-ink/15 hidden sm:block"></div>
             <div class="flex items-center gap-2 text-sm text-ink font-semibold">
               <i class="fa-solid fa-shield-halved text-brand text-base"></i>
-              <span>Garanzia 12 mesi</span>
+              <span>Garanzia 6 mesi</span>
             </div>
           </div>
         </div>
@@ -369,12 +369,9 @@ require_once __DIR__ . '/includes/header.php';
               <div class="absolute bottom-5 left-5 right-5 z-20 flex items-end justify-between gap-4">
                 <div>
                   <div id="heroRightTag" class="text-[10px] font-black tracking-[0.22em] text-brand uppercase font-display transition-opacity duration-300">01 / LA SEDE</div>
-                  <div class="text-white font-display font-black text-lg leading-tight mt-0.5">Via dei Livelli di Sopra, 3A</div>
+                  <div class="text-white font-display font-black text-lg leading-tight mt-0.5">Via dei Livelli di Sopra 3A, Villa Landri (BG)</div>
                 </div>
                 <div class="flex items-center gap-2">
-                  <span class="px-3 py-1.5 rounded-full bg-white/90 text-ink text-[11px] font-bold shadow-sm">
-                    Villa Landri (BG)
-                  </span>
                   <button
                     type="button"
                     id="heroRightNextBtn"
@@ -411,7 +408,7 @@ require_once __DIR__ . '/includes/header.php';
       }
     }
   ?>
-  <div class="bg-metallic-dark text-white py-3.5 relative z-20 shadow-lg">
+   <!-- <div class="bg-metallic-dark text-white py-3.5 relative z-20 shadow-lg">
     <div class="max-w-7xl mx-auto px-5 lg:px-8 flex flex-wrap items-center justify-between gap-4 text-xs font-semibold">
       <div class="flex items-center gap-3">
         <?php if ($isShopOpen): ?>
@@ -445,7 +442,7 @@ require_once __DIR__ . '/includes/header.php';
         <i class="fa-solid fa-arrow-right text-[10px]"></i>
       </button>
     </div>
-  </div>
+  </div>-->
 
   <!-- Brand Logos Marquee Section -->
   <section class="py-12 bg-white overflow-hidden relative">
@@ -562,8 +559,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="text-xs font-extrabold text-brand tracking-[0.2em] uppercase font-display">I NOSTRI SERVIZI</span>
           </div>
           <h2 class="font-display font-black text-ink text-4xl sm:text-5xl lg:text-[56px] leading-[1.05] tracking-tight">
-            Tutto per la tua auto<br>
-            sotto un unico tetto
+            Ogni servizio per la tua auto
           </h2>
         </div>
         <button
@@ -742,7 +738,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="text-xs font-extrabold text-brand tracking-[0.2em] uppercase font-display">CALCOLATORE SERVIZIO</span>
           </div>
           <h3 class="font-display font-black text-ink text-3xl lg:text-4xl leading-[1.06] tracking-tight mb-3">
-            Calcola tempo &amp; garanzia per la tua auto
+            Il tuo appuntamento in pochi click
           </h3>
           <p class="text-ink/70 text-sm leading-relaxed font-normal">
             Seleziona la marca e il servizio desiderato per scoprire la stima di consegna e richiedere direttamente la prenotazione.
@@ -982,7 +978,7 @@ require_once __DIR__ . '/includes/header.php';
           <span class="w-8 h-1 bg-brand rounded-full"></span>
         </div>
         <h2 class="font-display font-black text-ink text-4xl lg:text-6xl leading-[1] tracking-tight max-w-3xl mx-auto">
-          Uno spazio pensato per il lavoro fatto bene
+          La nostra officina da vicino
         </h2>
       </div>
 
@@ -1169,8 +1165,7 @@ require_once __DIR__ . '/includes/header.php';
             <span class="text-xs font-extrabold text-brand tracking-[0.2em] uppercase font-display">RECENSIONI VERIFICATE</span>
           </div>
           <h2 class="font-display font-black text-ink text-4xl lg:text-6xl leading-[1] tracking-tight">
-            Chi ci prova,<br />
-            torna sempre da noi
+            I clienti tornano, e portano anche gli amici
           </h2>
         </div>
         <div class="lg:col-span-6 flex items-center justify-start lg:justify-end">
